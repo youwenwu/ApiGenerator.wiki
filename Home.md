@@ -7,7 +7,7 @@ ApiGenerator是一个spring mvc的插件，致力于将开发人员从繁琐的�
 `````````
 <dependency>
 	<groupId>cn.bluesky</groupId>
-	<artifactId>api</artifactId>
+	<artifactId>api-generator</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 </dependency>
 `````````
